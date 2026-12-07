@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#26261f" />
+  <title>YESH. — יש. מותגים שנשארים | מיתוג נדל״ן</title>
+  <meta name="claude:search" content="Hebrew right-to-left portfolio website for a real-estate branding studio. Visitors scroll a dark editorial home page with a hero video, selected work cards, films and a contact form, and open project pages with image galleries." />
+  <meta name="description" content="YESH. — סטודיו בוטיק למיתוג נדל״ן. אסטרטגיה, זהות חזותית, דיגיטל וקריאייטיב לחברות ולפרויקטים בתחום הנדל״ן." />
+  <meta name="robots" content="index,follow" />
+  <!-- After the domain is live: add <link rel="canonical"> and make og:image / og:url absolute (https://your-domain/...). -->
+  <meta property="og:site_name" content="YESH." />
+  <meta property="og:locale" content="he_IL" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="YESH. | יש. מותגים שנשארים" />
+  <meta property="og:description" content="מיתוג נדל״ן. אסטרטגיה, זהות ונוכחות לפרויקטים שאי אפשר להתעלם מהם." />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="YESH. — יש. מותגים שנשארים. מיתוג נדל״ן" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <!-- Self-hosted fonts: standalone copy, no external font services -->
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="preload" as="image" href="assets/hero/YESH_video_poster.jpg" fetchpriority="high" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"YESH.","description":"מיתוג נדל״ן — אסטרטגיה, זהות חזותית, דיגיטל וקריאייטיב.","areaServed":"IL","knowsLanguage":["he","en"]}</script>
+  <script src="app.js" defer></script>
+  <script src="gooey-nav.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">דילוג לתוכן</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner shell">
+      <a class="brand" href="#top" aria-label="YESH. — חזרה לתחילת העמוד">
+        <img src="assets/rinat-logo.svg" width="159" height="34" alt="Rinat Shitrit" /><span class="brand-tagline" lang="en" aria-hidden="true">DIGITAL &amp; BRAND DESIGNER</span>
+      </a>
+      <nav class="main-nav" aria-label="ניווט ראשי">
+        <a href="#top">בית</a>
+        <a href="#studio">הסטודיו</a>
+        <a href="#work">פרויקטים</a>
+        <a href="work/films.html">וידאו</a>
+        <a href="#expertise">מה אנחנו עושים</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--secondary header-cta" href="#contact"><span>בואו נדבר</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-overlay" id="mobile-menu" aria-hidden="true" inert>
+    <nav aria-label="תפריט נייד">
+      <a href="#studio"><small>01</small> הסטודיו</a>
+      <a href="#work"><small>02</small> הפרויקטים</a><a href="work/films.html"><small>03</small> וידאו</a>
+      <a href="#expertise"><small>04</small> המומחיות</a>
+      <a href="#contact"><small>05</small> בואו נדבר</a>
+    </nav>
+    <p dir="ltr" lang="en">YESH. / CREATIVE REAL ESTATE BRANDING</p>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <!-- Plays once (no loop) and rests on its last frame. Reduced motion: no <source> matches, so only the poster shows and the video is never downloaded. -->
+        <video class="hero-video" aria-hidden="true" autoplay muted playsinline preload="auto" poster="assets/hero/YESH_video_poster.jpg" width="1280" height="720" disablepictureinpicture disableremoteplayback>
+          <source src="assets/hero/YESH_Hero_One_Play.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)" />
+        </video>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="hero-shell shell">
+        <div class="hero-content">
+          <h1 id="hero-title" class="hero-title reveal">
+            <span class="hero-title-soft">יש.</span>
+            <span>מותגים</span>
+            <span>שנשארים<span class="accent-dot">.</span></span>
+          </h1>
+          <div class="hero-bottom reveal">
+            <div class="hero-subline"><p>מיתוג נדל״ן.<br>אסטרטגיה, זהות ונוכחות שמייצרות&nbsp;משמעות.</p></div>
+            <div class="hero-actions"><a class="btn btn--primary" href="#contact"><span>בואו נדבר על הפרויקט</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></a><a class="btn btn--secondary" href="#work"><span>לצפייה בפרויקטים</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></a></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-foot shell" lang="en">
+        <span>JERUSALEM · WORKING EVERYWHERE</span>
+        <span>SCROLL TO EXPLORE <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></span>
+      </div>
+    </section>
+
+    <section class="intro section-space" id="studio" aria-labelledby="intro-title">
+      <div class="shell intro-grid">
+        
+        <div class="intro-content">
+          <h2 id="intro-title" class="intro-headline reveal">לא ממתגים<br><em>רק בניינים.</em><br>בונים סיבה<br>לבחור בהם.</h2>
+          <div class="intro-under reveal"><p>ממחקר ואסטרטגיה, דרך זהות חזותית ועד לחוויית המותג בכל נקודת מפגש — אנחנו יוצרים נוכחות שמבדלת פרויקטים ויוצרת חיבור אמיתי עם האנשים הנכונים.</p><a class="link-arrow" href="#expertise"><span>איך אנחנו עובדים</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section-space" id="work" aria-labelledby="work-title">
+      <div class="shell">
+        <div class="section-heading"><div><h2 id="work-title">עבודות<br><i>נבחרות.</i></h2></div><p>חמישה פרויקטים. חמישה עולמות של מותג.</p></div>
+        <ul class="wtiles" role="list">
+          <li class="wt-item"><a class="wt" href="work/garda.html" data-work="garda" aria-expanded="false"><img src="assets/work/garda/garda-03.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="" /><span class="wt-over"><strong dir="ltr" lang="en">GARDA.</strong><span>לחיות בין הפארק לאגם</span><svg class="wt-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M6 15l6-6 6 6"/></svg></span></a></li>
+          <li class="wt-item"><a class="wt" href="work/horesh.html" data-work="horesh" aria-expanded="false"><img src="assets/work/horesh/horesh-square.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="" /><span class="wt-over"><strong dir="rtl" lang="he">החורש.</strong><span>מגורי בוטיק, קו ראשון לנוף</span><svg class="wt-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M6 15l6-6 6 6"/></svg></span></a></li>
+          <li class="wt-item"><a class="wt" href="work/living10.html" data-work="living10" aria-expanded="false"><img src="assets/work/living10/living10-02.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="" /><span class="wt-over"><strong dir="ltr" lang="en">10 LIVING.</strong><span>איכות חיים חדשה ברחובות</span><svg class="wt-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M6 15l6-6 6 6"/></svg></span></a></li>
+          <li class="wt-item"><a class="wt" href="work/tzurim.html" data-work="tzurim" aria-expanded="false"><img src="assets/work/tzurim/tzurim-01.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="" /><span class="wt-over"><strong dir="ltr" lang="en">TZURIM.</strong><span>מגדל מגורים בארנונה הוותיקה</span><svg class="wt-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M6 15l6-6 6 6"/></svg></span></a></li>
+          <li class="wt-item"><a class="wt" href="work/bareket.html" data-work="bareket" aria-expanded="false"><img src="assets/work/bareket/bareket-01.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="" /><span class="wt-over"><strong dir="ltr" lang="en">BAREKET.</strong><span>מגורי בוטיק במקור חיים</span><svg class="wt-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M6 15l6-6 6 6"/></svg></span></a></li>
+        </ul>
+        <script type="application/json" id="work-data">[{"id": "garda", "name": "GARDA.", "sub": "לחיות בין הפארק לאגם", "href": "work/garda.html", "cover": "assets/work/garda/garda-03.jpg", "coverAlt": "הלוגו GARDA עם יונק דבש", "meta": [["תחום", "מיתוג פרויקט מגורים"], ["מיקום", "עיר גנים, ירושלים"], ["תוצרים", "לוגו ושפה חזותית, פלטת צבעים, השראה צילומית, דף נחיתה, מודעת עיתון, דיגיטל וסושיאל"]], "story": [["האתגר", "״לחיות בין הפארק לאגם״. מותג לפרויקט מגורים בעיר גנים המתחדשת, שצריך להעביר טבע, שקט ואיכות חיים עוד לפני שהמגדלים עומדים."], ["הפתרון", "לוגוטייפ קלאסי ומרווח עם יונק דבש שנח על האות A, ופלטה של ירוק יער, שזיף מעושן ואבן חמימה, שמלווה את המותג מהלוגו ועד דף הנחיתה, המודעה בעיתון והקמפיין ברשתות."]], "slides": [{"src": "assets/work/garda/garda-03.jpg", "alt": "הלוגו GARDA עם יונק דבש, על רקע עלים ירוקים כהים"}, {"src": "assets/work/garda/garda-01.jpg", "alt": "הלוגו GARDA בבהיר על ירוק יער, עם יונק דבש מעל האות A ושורת הסלוגן ״לחיות בין הפארק לאגם״"}, {"src": "assets/work/garda/garda-09.jpg", "alt": "פלטת צבעים בשלושה פסים: Forest Green, Smoked Plum ו־Warm Stone"}, {"src": "assets/work/garda/garda-07.jpg", "alt": "קולאז׳ השראה: ילדה נושפת בשן הארי ליד אגם ויונק דבש מעליה, ילד תלוי על עץ, כוסות קפה, חברים מרימים כוסית ופרחי לילך"}, {"src": "assets/work/garda/garda-04.jpg", "alt": "הלוגו GARDA בירוק כהה על רקע לבן"}, {"src": "assets/work/garda/garda-08.jpg", "alt": "הלוגו GARDA בבהיר על רקע שזיף כהה עם פרחים"}, {"src": "assets/work/garda/garda-02.jpg", "alt": "מחשב נייד מציג את דף הנחיתה של GARDA: פס שזיף עם לוגו, יתרונות וטופס, לצד הדמיית המגדלים מעל האגם"}, {"src": "assets/work/garda/garda-06.jpg", "alt": "ידיים מחזיקות עיתון עם מודעת GARDA: הדמיית המגדלים מעל האגם ובחלק התחתון לוגו, טקסט ואייקונים על שזיף"}, {"src": "assets/work/garda/garda-05.jpg", "alt": "דף הנחיתה, פוסט סושיאל ומודעת אינסטגרם של GARDA על מחשב, טלפון וטאבלט"}]}, {"id": "horesh", "name": "החורש.", "sub": "מגורי בוטיק, קו ראשון לנוף", "href": "work/horesh.html", "cover": "assets/work/horesh/horesh-square.jpg", "coverAlt": "הלוגו החורש", "meta": [["תחום", "שיום ומיתוג פרויקט בוטיק"], ["מיקום", "אלעד"], ["תוצרים", "שם, לוגו, צבע וטיפוגרפיה, שילוט, אריזות ומתנות, ניירת, מודעות, דף נחיתה וסושיאל"]], "story": [["האתגר", "פרויקט מגורי בוטיק בקו ראשון לחורש הטבעי באלעד, שצריך שם ומותג שמעבירים מיד את החיבור לטבע ולנוף הפתוח."], ["הפתרון", "השם ״החורש״ נולד מהמיקום עצמו: עברי, פשוט וזכיר. סביבו נבנתה שפה של ירוק עמוק, זהב ועלים, שמלווה את המותג מהשילוט ברחוב ועד ערכות המתנה, הניירת, המודעות והדיגיטל."]], "slides": [{"src": "assets/work/horesh/horesh-03.jpg", "alt": "הלוגו החורש בזהב על רקע עלים ירוקים כהים, עם השורה ״מגורי בוטיק · קו ראשון לנוף״"}, {"src": "assets/work/horesh/horesh-01.jpg", "alt": "שקף ״משמעות השם״: שם שנולד מהמיקום, קו ראשון לחורש הטבעי, ומבטא את החיבור בין הבית לטבע"}, {"src": "assets/work/horesh/horesh-02.jpg", "alt": "לוח השראה: פלטת ירוקים, חום וחרדל, טקסטורות טבעיות, חורש, שקיעה ופנים בית חמים"}, {"src": "assets/work/horesh/horesh-04.jpg", "alt": "הלוגו החורש בירוק כהה על רקע לבן"}, {"src": "assets/work/horesh/horesh-05.jpg", "alt": "הלוגו החורש בזהב על רקע לבן"}, {"src": "assets/work/horesh/horesh-06.jpg", "alt": "שקף טיפוגרפיה: הפונט FbHadasaNew והאלפבית העברי"}, {"src": "assets/work/horesh/horesh-07.jpg", "alt": "גדר אתר ירוקה לאורך רחוב עם הלוגו החורש וצילום פנים"}, {"src": "assets/work/horesh/horesh-08.jpg", "alt": "שלט רחוב של החורש עם נוף שקיעה ופרטי הפרויקט"}, {"src": "assets/work/horesh/horesh-09.jpg", "alt": "שלט חוצות גדול של החורש בתחנת אוטובוס"}, {"src": "assets/work/horesh/horesh-10.jpg", "alt": "קופסה ירוקה מרובעת עם הלוגו החורש בזהב"}, {"src": "assets/work/horesh/horesh-11.jpg", "alt": "שקית נייר ירוקה עם הלוגו החורש"}, {"src": "assets/work/horesh/horesh-12.jpg", "alt": "שקית חליטת צמחים שקופה עם תווית החורש, ״מהטבע, בשבילך״"}, {"src": "assets/work/horesh/horesh-13.jpg", "alt": "קופסת מתנה ירוקה פתוחה עם צנצנות, על שולחן מול חלון"}, {"src": "assets/work/horesh/horesh-14.jpg", "alt": "ניירת: דף מכתבים וכרטיס ביקור עם הלוגו, בצל עלים"}, {"src": "assets/work/horesh/horesh-15.jpg", "alt": "תליוני דלת בירוק ובבהיר עם הלוגו ופרטי הפרויקט"}, {"src": "assets/work/horesh/horesh-16.jpg", "alt": "מודעה בעיתון פתוח: עלים ירוקים וכיתוב ״בקרוב תחיו בקו הראשון לנוף״"}, {"src": "assets/work/horesh/horesh-17.jpg", "alt": "מגזין פתוח עם מודעת החורש: לוגו, נוף חורש ומרפסת"}, {"src": "assets/work/horesh/horesh-18.jpg", "alt": "מסך מחשב שולחני עם דף הנחיתה של החורש"}, {"src": "assets/work/horesh/horesh-19.jpg", "alt": "יד מחזיקה טלפון עם פוסט אינסטגרם של החורש"}]}, {"id": "living10", "name": "10 LIVING.", "sub": "איכות חיים חדשה ברחובות", "href": "work/living10.html", "cover": "assets/work/living10/living10-02.jpg", "coverAlt": "הלוגו 10 LIVING", "meta": [["תחום", "מיתוג פרויקט מגורים"], ["מיקום", "רחובות"], ["תוצרים", "לוגו, מערכת עיצוב, השראה צילומית, ברושור, קטלוג דירות, שקית מותג"]], "story": [["האתגר", "״איכות חיים חדשה ברחובות״. מותג לפרויקט מגורים שצריך להרגיש חם, משפחתי ועכשווי, ולבלוט בין הפרויקטים בעיר."], ["הפתרון", "סימן שבנוי סביב הספרה 10, שהאותיות הגדולות שלה הופכות לחלון לצילום משפחתי. פלטה של שזיף, לילך ומרווה, ופרטים גיאומטריים קטנים, מלווים את המותג בברושור, בקטלוג הדירות ובשקית."]], "slides": [{"src": "assets/work/living10/living10-02.jpg", "alt": "הלוגו 10 LIVING בלבן על רקע שזיף כהה, עם ריבועים ומשולשים בגווני סגול ומרווה"}, {"src": "assets/work/living10/living10-05.jpg", "alt": "הלוגו 10 LIVING בשזיף כהה על רקע לבן"}, {"src": "assets/work/living10/living10-03.jpg", "alt": "מערכת עיצוב: ארבעה צבעים, שזיף, סגול לילך, מרווה וחאקי, עם תמונות השראה וטיפוגרפיה Neutra Display ואלמוני"}, {"src": "assets/work/living10/living10-07.jpg", "alt": "לוח השראה: משפחה בשדה בשקיעה, עלה יבש, עלים באור, אישה עם כלבים, משפחה בסלון, פרחי לילך וזוג נח במרפסת"}, {"src": "assets/work/living10/living10-04.jpg", "alt": "יד מחזיקה ברושור בשזיף כהה: הספרה 10 משמשת חלון לתמונת משפחה, והכיתוב ״איכות חיים חדשה ברחובות״"}, {"src": "assets/work/living10/living10-06.jpg", "alt": "קטלוג דירות פתוח: תוכנית דירת גן עם חצר ירוקה ומפרט טכני, לצד כריכה בשזיף עם הלוגו"}, {"src": "assets/work/living10/living10-01.jpg", "alt": "שקית נייר בשזיף כהה עם הלוגו 10 LIVING ותמונת משפחה בתוך הספרות"}]}, {"id": "tzurim", "name": "TZURIM.", "sub": "מגדל מגורים בארנונה הוותיקה", "href": "work/tzurim.html", "cover": "assets/work/tzurim/tzurim-01.jpg", "coverAlt": "הלוגו Tzurim בחול על רקע כחול כהה", "meta": [["תחום", "מיתוג פרויקט מגורים"], ["מיקום", "ארנונה הוותיקה"], ["תוצרים", "לוגו ושפה חזותית, ניירת, ברושור, שילוט וחוצות, מודעות דיגיטל"]], "story": [["האתגר", "״חווית מגורים שהיא אבן יסוד״. מותג למגדל מגורים בארנונה הוותיקה, שמחבר בין משפחה, שכונה ובית."], ["הפתרון", "סימן שנבנה מאות T מקושתת ופלטה של כחול לילה וחול. הקשת חוזרת בכל נקודת מגע: כחלון שדרכו רואים את המגדל, כצורה גדולה על הניירת וכרקע שקט לשקית ולכרטיס הביקור."]], "slides": [{"src": "assets/work/tzurim/tzurim-01.jpg", "alt": "הלוגו Tzurim בחול על רקע כחול כהה, עם השורה ״בארנונה הוותיקה״"}, {"src": "assets/work/tzurim/tzurim-09.jpg", "alt": "לוח השראה: משפחות בבית, טקסטורות אבן מסותתת ופלטת צבעים — לבן, חול, כחול כהה ואפור"}, {"src": "assets/work/tzurim/tzurim-03.jpg", "alt": "מודעה כפולה פתוחה במגזין: ילדה מצביעה על הדמיית המגדל בלילה, לצד כותרת, אייקונים ושורת המכירות"}, {"src": "assets/work/tzurim/tzurim-07.jpg", "alt": "ניירת המותג: דף מכתבים עם קשת אפורה גדולה, כרטיס ביקור כחול ומעטפה לבנה"}, {"src": "assets/work/tzurim/tzurim-08.jpg", "alt": "שקית נייר כחולה עם הלוגו בחול ואות T גדולה וטון־על־טון"}, {"src": "assets/work/tzurim/tzurim-04.jpg", "alt": "ברושור מתקפל פרוש: כריכה כחולה, מפת שכונה מאוירת, הדמיות פנים ותוכן בעברית ובאנגלית"}, {"src": "assets/work/tzurim/tzurim-02.jpg", "alt": "שלט חוצות מואר על קיר עירוני ועובר אורח חולף לידו"}, {"src": "assets/work/tzurim/tzurim-06.jpg", "alt": "יד מחזיקה טלפון עם מודעת דיגיטל של Tzurim ואייקוני יתרונות הפרויקט"}]}, {"id": "bareket", "name": "BAREKET.", "sub": "מגורי בוטיק במקור חיים", "href": "work/bareket.html", "cover": "assets/work/bareket/bareket-01.jpg", "coverAlt": "הלוגו BAREKET בקו לבן דק על רקע ירוק כהה", "meta": [["תחום", "מיתוג פרויקט בוטיק"], ["מיקום", "מקור חיים"], ["תוצרים", "לוגו, דוגמה גרפית, השראת צבע, מודעות דפוס ומובייל, מרצ׳נדייז"]], "story": [["האתגר", "מותג שקט ומדויק לפרויקט מגורי בוטיק במקור חיים."], ["הפתרון", "השם נולד מאבן הברקת, והשפה כולה נשענת עליה: ירוק עמוק, קו דק ואות B שמתפצלת לשני משטחים, שמשמשים גם כחלון לצילום משפחתי וגם כדוגמה חוזרת."]], "slides": [{"src": "assets/work/bareket/bareket-02.jpg", "alt": "קוראת מחזיקה עיתון עם מודעת BAREKET בירוק כהה: הדמיית הבניין, ואב ובנו בתוך האות B"}, {"src": "assets/work/bareket/bareket-01.jpg", "alt": "הלוגו BAREKET בקו לבן דק על רקע ירוק כהה, עם השורה ״מגורי בוטיק במקור חיים״"}, {"src": "assets/work/bareket/bareket-04.jpg", "alt": "דוגמה גרפית של אותיות B קוויות שחורות בשורות אלכסוניות על רקע לבן"}, {"src": "assets/work/bareket/bareket-05.jpg", "alt": "לוח השראת צבע: שישה פסים של טקסטורות — גלים בהירים, אבני ברקת ירוקות, עץ, נוצה ואדמה חומה"}, {"src": "assets/work/bareket/bareket-03.jpg", "alt": "יד מחזיקה טלפון עם מודעת מובייל של BAREKET ומחיר פתיחה"}, {"src": "assets/work/bareket/bareket-06.jpg", "alt": "תיק בד לבן עם הלוגו BAREKET, נישא על כתף"}]}]</script>
+        <div class="work-foot"><span lang="en">GOOD BRANDS DON'T JUST LOOK DIFFERENT. THEY FEEL DIFFERENT.</span><a class="link-arrow" href="#contact"><span>הפרויקט הבא יכול להיות שלכם</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></a></div>
+      </div>
+    </section>
+
+    <section class="expertise section-space" id="expertise" aria-labelledby="expertise-title">
+      <div class="shell">
+        <div class="expertise-layout"><div><h2 id="expertise-title" class="big-section-title reveal">מהרעיון<br>ועד ה־<em>וואו.</em></h2><p class="expertise-intro reveal">כל מה שפרויקט צריך כדי להפוך למותג שמדברים עליו. בלי רעש מיותר, עם מחשבה מאחורי כל פרט.</p></div><div class="expertise-list">
+          <details><summary><span class="service-num">01</span><span>אסטרטגיה ומיצוב</span><span class="service-plus" aria-hidden="true">+</span></summary><p>מחקר, הבנת קהל היעד, בידול, סיפור מותג, שיום וקופי שמדברים בשפת הפרויקט.</p></details>
+          <details><summary><span class="service-num">02</span><span>מיתוג וזהות חזותית</span><span class="service-plus" aria-hidden="true">+</span></summary><p>לוגו, שפה גרפית, מערכת מיתוג מלאה, ספר מותג, דפוס ושילוט שמייצרים זיהוי מיידי.</p></details>
+          <details><summary><span class="service-num">03</span><span>דיגיטל וחוויית מותג</span><span class="service-plus" aria-hidden="true">+</span></summary><p>אתרי פרויקטים, דפי נחיתה, ממשקים, חוויית משתמש ומפגשים דיגיטליים שמניעים לפעולה.</p></details>
+          <details><summary><span class="service-num">04</span><span>קמפיינים וקריאייטיב</span><span class="service-plus" aria-hidden="true">+</span></summary><p>קריאייטיב לקמפיינים, סושיאל, וידאו, חומרי מכירה וחוויית השקה אחידה.</p></details>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="manifesto" aria-labelledby="manifesto-title">
+      <div class="manifesto-inner shell"><h2 id="manifesto-title" class="reveal">אנחנו לא מחפשים<br><span>עוד פרויקט.</span><br>אנחנו מחפשים<br><em>את הפרויקט הבא<br>שאי אפשר לשכוח.</em></h2><div class="manifesto-bottom"><span dir="ltr" lang="en">THE BRAND BEFORE THE BUILDING.</span><a class="btn btn--secondary" href="#contact"><span>בואו נדבר</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></a></div></div>
+    </section>
+
+    <section class="contact section-space" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-grid">
+        <div><h2 id="contact-title" class="contact-title reveal">יש לכם<br>פרויקט?<br><em>יש לנו רעיון.</em></h2><p class="contact-copy">ספרו לנו בקצרה על הפרויקט, ונחזור אליכם.</p><div class="contact-english" dir="ltr" lang="en">GOOD THINGS START WITH A CONVERSATION.</div></div>
+        <form id="lead-form" class="contact-form" novalidate>
+          <div class="form-field"><label for="lead-name">שם</label><input id="lead-name" name="name" type="text" autocomplete="name" minlength="2" maxlength="80" required aria-required="true" aria-describedby="form-status" /></div>
+          <div class="form-field"><label for="lead-contact">טלפון או אימייל</label><input id="lead-contact" name="contact" type="text" inputmode="email" autocomplete="email" maxlength="120" required aria-required="true" aria-describedby="form-status" /></div>
+          <div class="form-field"><label for="lead-message">על מה מדובר? <span class="form-optional">(לא חובה)</span></label><textarea id="lead-message" name="message" rows="2" maxlength="2000"></textarea></div>
+          <div class="form-hp" aria-hidden="true"><label for="lead-website">אתר</label><input id="lead-website" name="website" type="text" tabindex="-1" autocomplete="off" /></div>
+          <div class="form-consent"><input id="lead-consent" name="consent" type="checkbox" value="yes" required aria-required="true" aria-describedby="form-status" /><label for="lead-consent">אני מסכים/ה ל<a href="privacy.html">מדיניות הפרטיות</a></label></div>
+          <button type="submit" class="btn btn--primary submit-button"><span>שליחה</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><a class="footer-logo" href="#top" aria-label="YESH. — חזרה לתחילת העמוד"><img src="assets/rinat-logo.svg" alt="Rinat Shitrit" width="125" height="27" /></a><span lang="en">BRANDS THAT STAY.</span><span class="footer-links"><a href="privacy.html">מדיניות פרטיות</a><button type="button" class="consent-reopen" data-consent-open hidden>הגדרות עוגיות</button></span><span lang="en">© <span id="year">2026</span> RINAT SHITRIT. · ALL RIGHTS RESERVED</span></div></footer>
+</body>
+</html>
