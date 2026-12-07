@@ -319,3 +319,13 @@
 @media(hover:hover){.xp-step:hover .xp-num{color:var(--ink)}.xp-step:hover .f{fill:var(--ink);transform:scale(1.15)}}
 @media(max-width:1100px){.xp-steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:56px}.xp-rail{display:none}.xp-node{display:none}.xp-step{padding-top:0}}
 @media(max-width:700px){.xp-head{grid-template-columns:1fr;gap:24px}.xp-steps{grid-template-columns:1fr;row-gap:0;border-inline-start:1px solid #a89d90;margin-inline-start:6px}.xp-step{padding:0 0 44px;padding-inline-start:26px}.xp-step:last-child{padding-bottom:0}.xp-node{display:block;top:6px;inset-inline-start:-7px}.xp-num{font-size:64px}.xp-step p{font-size:15px}}
+/* expertise icons: bolder, on a tinted tile */
+.xp-ico{display:grid;place-items:center;width:clamp(88px,7.4vw,116px);aspect-ratio:1;background:#C7B6A6;border-radius:4px;transition:background .35s}
+.xp-ico svg{width:58%;stroke-width:1.7}
+.xp-ico .g{stroke:#6f6559}
+.xp-ico .f{fill:#fafafa}
+.xp-top{align-items:center}
+.xp-num{font-size:clamp(56px,5.4vw,96px)}
+@media(hover:hover){.xp-step:hover .xp-ico{background:var(--ink)}.xp-step:hover .xp-ico svg{stroke:#e8e2d9}.xp-step:hover .xp-ico .g{stroke:#a89d90}.xp-step:hover .f{fill:#C7B6A6}}
+.xp-ico svg{transition:stroke .35s}
+@media(max-width:700px){.xp-ico{width:84px}.xp-num{font-size:56px}}
