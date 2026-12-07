@@ -329,3 +329,4 @@
 @media(hover:hover){.xp-step:hover .xp-ico{background:var(--ink)}.xp-step:hover .xp-ico svg{stroke:#e8e2d9}.xp-step:hover .xp-ico .g{stroke:#a89d90}.xp-step:hover .f{fill:#C7B6A6}}
 .xp-ico svg{transition:stroke .35s}
 @media(max-width:700px){.xp-ico{width:84px}.xp-num{font-size:56px}}
+.contact-copy{margin-bottom:12px}.contact-english{text-align:right;margin-bottom:clamp(18px,3.6vh,44px)}
