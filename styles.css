@@ -279,7 +279,8 @@
 .case-gallery.is-slides{grid-template-columns:1fr;gap:clamp(28px,4vw,56px)}
 .case-gallery.is-slides .frame{aspect-ratio:16/9;background:#f4f1ec}
 .case-gallery.is-slides img{object-fit:contain}
-/* home grid: 5 projects -> GARDA leads as a 2x2 tile on desktop */
+/* home grid: 6 projects -> 3 columns on desktop, GARDA leads as a 2x2 tile (3x3 fills exactly) */
+@media(min-width:1101px){.wtiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .wtiles{grid-auto-flow:row dense}
 @media(min-width:1101px){.wtiles>.wt-item:first-child{grid-column:span 2;grid-row:span 2}}
 .wp-track{aspect-ratio:16/9}
