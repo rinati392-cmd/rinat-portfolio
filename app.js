@@ -247,7 +247,7 @@ if(form){
     tr.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(idx()+1)}else if(e.key==='ArrowRight'){e.preventDefault();go(idx()-1)}});
     nav.append(prev,cnt,next);sl.append(tr,nav);
     // info
-    const info=h('div','wp-info');const t=h('h3','',d.name);t.tabIndex=-1;t.dir='ltr';t.style.textAlign='right';
+    const info=h('div','wp-info');const t=h('h3','',d.name);t.tabIndex=-1;t.dir='auto';t.style.textAlign='right';
     const dl=h('dl','wp-meta');d.meta.forEach(([k,v])=>{const r=h('div');r.append(h('dt','',k),h('dd','',v));dl.append(r)});
     const st=h('div','wp-story');d.story.forEach(([k,v])=>st.append(h('h4','',k),h('p','',v)));
     const act=h('div','wp-actions');const x=h('button','wp-close','✕');x.type='button';x.setAttribute('aria-label','סגירת הפרויקט');x.onclick=()=>close();
