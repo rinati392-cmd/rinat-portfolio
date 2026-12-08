@@ -39,6 +39,7 @@
 @keyframes heroIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 .hero .reveal{opacity:1;transform:none;transition:none;animation:heroIn .85s cubic-bezier(.19,.69,.22,1) both}.hero .reveal:nth-child(2){animation-delay:.12s}.hero .reveal:nth-child(3){animation-delay:.24s}
 .work-foot>span{direction:ltr;text-align:right}
+.work-foot{justify-content:flex-end}
 /* Precise mobile tuning */
 @media(max-width:650px){
 .hero-title{font-size:clamp(42px,16vw,80px)}
