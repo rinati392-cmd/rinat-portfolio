@@ -338,3 +338,8 @@
 .hero-down:hover{background:var(--paper);color:var(--ink)}
 @keyframes heroDown{0%,100%{transform:translateY(-3px)}50%{transform:translateY(4px)}}
 @media(prefers-reduced-motion:reduce){.hero-down svg{animation:none}}
+
+/* home grid: 7 projects -> 5 columns x 2 rows on desktop (GARDA 2x2 + 6 tiles fills exactly); tablets: GARDA full width + 3 rows of 2 */
+@media(min-width:1101px){.wtiles{grid-template-columns:repeat(5,minmax(0,1fr))}.wt-over{padding:16px}.wt-over strong{font-size:clamp(20px,1.7vw,30px)}.wt-over span{font-size:clamp(13px,.95vw,15px)}.wtiles>.wt-item:first-child .wt-over strong{font-size:clamp(28px,2.6vw,44px)}.wtiles>.wt-item:first-child .wt-over span{font-size:17px}}
+@media(max-width:1100px) and (min-width:601px){.wtiles>.wt-item:first-child{grid-column:1/-1}}
+@media(max-width:1100px) and (min-width:601px){.wtiles>.wt-item:first-child .wt{aspect-ratio:2/1}.wtiles>.wt-item:first-child .wt img{aspect-ratio:2/1;object-position:50% 72%}}
