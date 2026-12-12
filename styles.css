@@ -348,7 +348,7 @@
 /* Hebrew project names (e.g. ברזאני גרין) */
 .case-title.is-he{font-family:var(--he);letter-spacing:-.02em;font-weight:600}.wt-over strong.is-he{font-family:var(--he);letter-spacing:0;font-weight:600}
 /* studio: profile portrait */
-.intro .intro-grid{grid-template-columns:minmax(0,1fr) clamp(260px,26vw,420px);align-items:end}
+.intro .intro-grid{grid-template-columns:minmax(0,1fr) clamp(260px,26vw,420px);align-items:start}.intro-portrait{padding-top:.12em;font-size:clamp(55px,7.4vw,132px)}.intro-portrait figcaption{font-size:11px}
 .intro .intro-content{grid-column:1;min-width:0}
 .intro-portrait{grid-column:2;margin:0}
 .intro-portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:4px;background:#e2d6c8}
